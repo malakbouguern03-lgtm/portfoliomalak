@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Malak Bouguern — Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&family=Orbitron:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- Custom Cursor -->
+  <div class="cursor-dot"></div>
+  <div class="cursor-ring"></div>
+
+  <!-- Animated Background -->
+  <div class="bg-canvas">
+    <canvas id="particleCanvas" class="particle-canvas"></canvas>
+    <div class="bg-orb orb-1"></div>
+    <div class="bg-orb orb-2"></div>
+    <div class="bg-orb orb-3"></div>
+    <div class="bg-grid"></div>
+    <div class="noise-overlay"></div>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="nav" id="nav">
+    <a href="#home" class="nav-logo">Malak<span class="accent">.</span></a>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home" class="nav-link active-link">Home</a></li>
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#skills" class="nav-link">Skills</a></li>
+      <li><a href="#certificates" class="nav-link">Certificates</a></li>
+      <li><a href="#projects" class="nav-link">Work</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- ===================== HERO ===================== -->
+  <section id="home" class="hero">
+
+    <!-- Cinematic background layers -->
+    <div class="hero-bg-layer">
+      <div class="hero-horizon"></div>
+      <div class="hero-beam beam-1"></div>
+      <div class="hero-beam beam-2"></div>
+    </div>
+
+    <div class="hero-inner">
+
+      <!-- LEFT: Text content -->
+      <div class="hero-content">
+
+        <div class="hero-badge reveal" data-delay="0">
+          <span class="badge-dot"></span>
+          Available for opportunities
+        </div>
+
+        <!-- Big PORTFOLIO eyebrow -->
+        <div class="hero-eyebrow reveal" data-delay="100">
+          <span class="eyebrow-line"></span>
+          <span class="eyebrow-text">PORTFOLIO</span>
+          <span class="eyebrow-line"></span>
+        </div>
+
+        <h1 class="hero-title reveal" data-delay="200">
+          <span class="title-first">MALAK</span>
+          <span class="title-last">BOUGUERN</span>
+        </h1>
+
+        <p class="hero-roles reveal" data-delay="300">
+          <span class="role-item">IS & Software Engineer</span>
+          <span class="role-sep">·</span>
+          <span class="role-item">Web Developer</span>
+          <span class="role-sep">·</span>
+          <span class="role-item">Designer</span>
+          <span class="role-sep">·</span>
+          <span class="role-item">Digital Creator</span>
+        </p>
+
+        <p class="hero-desc reveal" data-delay="400">
+          I build front-end interfaces, work with databases,<br class="br-desktop"> and craft digital experiences that blend technology with design.
+        </p>
+
+        <div class="hero-cta reveal" data-delay="500">
+          <a href="#projects" class="btn btn-primary">
+            <span>View My Work</span>
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a href="#contact" class="btn btn-ghost">
+            <span>Contact Me</span>
+          </a>
+        </div>
+
+        <div class="hero-socials reveal" data-delay="600">
+          <a href="https://www.linkedin.com/in/malak-bouguern-95133a2a6" target="_blank" class="social-icon-link" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+          </a>
+          <a href="https://github.com/malakbouguern" target="_blank" class="social-icon-link" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+          </a>
+          <a href="mailto:malakbouguern03@gmail.com" class="social-icon-link" aria-label="Email">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          </a>
+        </div>
+
+      </div>
+
+      <!-- RIGHT: Photo -->
+      <div class="hero-visual reveal" data-delay="150">
+
+        <!-- Decorative ring -->
+        <div class="photo-orbit">
+          <div class="orbit-ring ring-outer"></div>
+          <div class="orbit-ring ring-inner"></div>
+          <div class="orbit-dot dot-1"></div>
+          <div class="orbit-dot dot-2"></div>
+          <div class="orbit-dot dot-3"></div>
+        </div>
+
+        <div class="photo-frame">
+          <div class="frame-glow"></div>
+          <div class="frame-scanline"></div>
+          <div class="frame-corner fc-tl"></div>
+          <div class="frame-corner fc-tr"></div>
+          <div class="frame-corner fc-bl"></div>
+          <div class="frame-corner fc-br"></div>
+          <img src="assets/profile.jpg.jpg" alt="Malak Bouguern" class="profile-photo">
+        </div>
+
+        <!-- Floating stat chips -->
+        <div class="floating-stat stat-1">
+          <span class="stat-num">5+</span>
+          <span class="stat-label">Events</span>
+        </div>
+        <div class="floating-stat stat-2">
+          <span class="stat-num">8+</span>
+          <span class="stat-label">Certificates</span>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Scroll hint -->
+    <div class="hero-scroll-hint">
+      <div class="scroll-mouse">
+        <div class="scroll-wheel"></div>
+      </div>
+      <span>Scroll</span>
+    </div>
+
+  </section>
+
+  <!-- ===================== ABOUT ===================== -->
+  <section id="about" class="about reveal">
+    <div class="container">
+
+      <div class="section-tag">About Me</div>
+
+      <div class="about-grid">
+        <div class="about-left">
+          <h2 class="section-title">Creative Mind<br><em>with a Tech</em><br>Background</h2>
+          <p class="about-lead">
+            I'm a third-year Information Systems and Software Engineering student passionate about technology, digital communication, and creative media.
+          </p>
+          <p class="about-body">
+            I create visual content, manage social media communication, edit videos, and design digital materials that help projects look professional and communicate clearly.
+          </p>
+          <div class="about-actions">
+            <a href="#projects" class="btn btn-primary"><span>See My Work</span>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <a href="#contact" class="btn btn-ghost">Get in Touch</a>
+          </div>
+        </div>
+
+        <div class="about-right">
+          <div class="what-i-do-card glass-card">
+            <h3>What I Do</h3>
+            <p class="what-i-do-intro">I'm a third-year Information Systems &amp; Software Engineering student who bridges the gap between technology, design, and digital communication — building functional interfaces, managing data, and crafting compelling visual content.</p>
+            <div class="focus-grid">
+              <div class="focus-item">
+                <div class="focus-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+                </div>
+                <div>
+                  <strong>Front-End Development</strong>
+                  <p>Building responsive web interfaces with HTML, CSS &amp; JavaScript</p>
+                </div>
+              </div>
+              <div class="focus-item">
+                <div class="focus-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
+                </div>
+                <div>
+                  <strong>Database &amp; SQL</strong>
+                  <p>Designing and querying relational databases with MySQL &amp; SQL</p>
+                </div>
+              </div>
+              <div class="focus-item">
+                <div class="focus-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+                </div>
+                <div>
+                  <strong>UI/UX Design</strong>
+                  <p>Creating usability-focused interfaces with strong visual hierarchy</p>
+                </div>
+              </div>
+              <div class="focus-item">
+                <div class="focus-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg>
+                </div>
+                <div>
+                  <strong>Digital Content Creation</strong>
+                  <p>Video editing, graphic design, and branded social media content</p>
+                </div>
+              </div>
+              <div class="focus-item">
+                <div class="focus-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 20V10"/><path d="M12 20V4"/><path d="M6 20v-6"/></svg>
+                </div>
+                <div>
+                  <strong>Digital Marketing</strong>
+                  <p>Campaign planning, event promotion &amp; social media strategy</p>
+                </div>
+              </div>
+              <div class="focus-item">
+                <div class="focus-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                </div>
+                <div>
+                  <strong>Team Leadership &amp; Events</strong>
+                  <p>Coordinating teams, managing media, and organizing events</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===================== SKILLS ===================== -->
+  <section id="skills" class="skills reveal">
+    <div class="container">
+
+      <div class="section-tag">Expertise</div>
+      <h2 class="section-title centered">Skills & Capabilities</h2>
+
+      <div class="skills-grid">
+
+        <div class="skill-card glass-card">
+          <div class="skill-card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+          </div>
+          <h3>Creative & Media</h3>
+          <ul>
+            <li>Graphic Design <em>(Canva)</em></li>
+            <li>Video Editing <em>(CapCut, Canva Video Editor)</em></li>
+            <li>Content Creation <em>(Instagram, Branding Posts)</em></li>
+            <li>Social Media Management <em>(Instagram, Event Promotion)</em></li>
+            <li>Digital Marketing <em>(Campaign Planning, Media Promotion)</em></li>
+          </ul>
+        </div>
+
+        <div class="skill-card glass-card">
+          <div class="skill-card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+          </div>
+          <h3>Technical Skills</h3>
+          <ul>
+            <li>Front-End Development <em>(HTML, CSS, JavaScript)</em></li>
+            <li>Information Systems &amp; Data Management</li>
+            <li>Database Management <em>(SQL, MySQL)</em></li>
+            <li>Responsive Web Design</li>
+            <li>Git &amp; GitHub</li>
+            <li>Web Interface Design</li>
+            <li>System Analysis &amp; Problem Solving</li>
+          </ul>
+        </div>
+
+        <div class="skill-card glass-card">
+          <div class="skill-card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+          </div>
+          <h3>Design & UX</h3>
+          <ul>
+            <li>UI/UX Design</li>
+            <li>User Interface Design</li>
+            <li>User Experience Optimization</li>
+            <li>Visual Communication</li>
+            <li>Responsive Design</li>
+            <li>Web &amp; Mobile Interface Design</li>
+          </ul>
+        </div>
+
+        <div class="skill-card glass-card">
+          <div class="skill-card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+          </div>
+          <h3>Soft Skills</h3>
+          <ul>
+            <li>Leadership</li>
+            <li>Team Coordination</li>
+            <li>Communication &amp; Public Speaking</li>
+            <li>Creativity &amp; Problem Solving</li>
+            <li>Adaptability</li>
+            <li>Time Management</li>
+            <li>Project Planning &amp; Event Organization</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CERTIFICATES ===================== -->
+  <section id="certificates" class="certificates reveal">
+    <div class="container">
+
+      <div class="section-tag">Achievements</div>
+      <h2 class="section-title centered">Certificates</h2>
+      <p class="section-desc">A selection of certificates earned in organizing events, creative media, and related fields.</p>
+
+      <div class="cert-track-wrapper">
+        <div class="cert-track" id="certTrack">
+          <div class="cert-item"><img src="assets/afrobot-malak.png.png" alt="Afrobot Certificate"></div>
+          <div class="cert-item"><img src="assets/icpet-malak.png.png" alt="ICPET Certificate"></div>
+          <div class="cert-item"><img src="assets/financial-inclusion.png.png" alt="Financial Inclusion Certificate"></div>
+          <div class="cert-item"><img src="assets/icpse-2025.png.png" alt="ICPSE 2025 Certificate"></div>
+          <div class="cert-item"><img src="assets/formation-marketing.png.png" alt="Marketing Formation Certificate"></div>
+          <div class="cert-item"><img src="assets/formation-canva.png.png" alt="Canva Formation Certificate"></div>
+          <div class="cert-item"><img src="assets/membership.png.png" alt="Membership Certificate"></div>
+          <div class="cert-item"><img src="assets/enerise-1.png.png" alt="EneRise Certificate"></div>
+        </div>
+
+        <button class="cert-nav cert-prev" id="certPrev" aria-label="Previous">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg>
+        </button>
+        <button class="cert-nav cert-next" id="certNext" aria-label="Next">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+        </button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===================== PROJECTS ===================== -->
+  <section id="projects" class="projects reveal">
+    <div class="container">
+
+      <div class="section-tag">My Work</div>
+      <h2 class="section-title centered">Selected Projects</h2>
+      <p class="section-desc">Creative, media, design, and video editing projects.</p>
+
+      <!-- Project 01 -->
+      <div class="project-block reveal">
+        <div class="project-meta">
+          <span class="project-num">01</span>
+          <div>
+            <h3 class="project-title">Media Manager — EneRise Event</h3>
+            <p class="project-desc">As a Media Manager for EneRise, I created and managed visual content to support communication, promotion, and event visibility.</p>
+            <div class="project-tags">
+              <span>Graphic Design</span>
+              <span>Social Media</span>
+              <span>Event</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="arc-carousel" data-carousel>
+          <button class="arc-btn prev" type="button" aria-label="Previous">&#10094;</button>
+          <div class="arc-stage">
+            <div class="arc-ring"><span>ENE RISE</span></div>
+            <div class="arc-track">
+              <button class="arc-card is-active" type="button"><img src="assets/enerise-mail.png.PNG" alt="EneRise design 1"></button>
+              <button class="arc-card" type="button"><img src="assets/enerise-workshop-1.png.png" alt="EneRise design 2"></button>
+              <button class="arc-card" type="button"><img src="assets/enerise-workshop-2.png.png" alt="EneRise design 3"></button>
+              <button class="arc-card" type="button"><img src="assets/speakers-post.png.png" alt="EneRise design 4"></button>
+              <button class="arc-card" type="button"><img src="assets/clubs-participants.png.png" alt="EneRise design 5"></button>
+            </div>
+          </div>
+          <button class="arc-btn next" type="button" aria-label="Next">&#10095;</button>
+        </div>
+      </div>
+
+      <!-- Project 02 -->
+      <div class="project-block reveal">
+        <div class="project-meta">
+          <span class="project-num">02</span>
+          <div>
+            <h3 class="project-title">Graphic Design Projects</h3>
+            <p class="project-desc">Recruitment designs, social media posts, promotional visuals, and creative communication materials.</p>
+            <div class="project-tags">
+              <span>Canva</span>
+              <span>Visual Design</span>
+              <span>Branding</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="arc-carousel" data-carousel>
+          <button class="arc-btn prev" type="button" aria-label="Previous">&#10094;</button>
+          <div class="arc-stage">
+            <div class="arc-ring"><span>DESIGN</span></div>
+            <div class="arc-track">
+              <button class="arc-card is-active" type="button"><img src="assets/we-are-1.png.png" alt="Design 1"></button>
+              <button class="arc-card" type="button"><img src="assets/we-are-2.png.png" alt="Design 2"></button>
+              <button class="arc-card" type="button"><img src="assets/we-are-3.png.png" alt="Design 3"></button>
+              <button class="arc-card" type="button"><img src="assets/we-are-4.png.png" alt="Design 4"></button>
+              <button class="arc-card" type="button"><img src="assets/we-are-5.png.png" alt="Design 5"></button>
+              <button class="arc-card" type="button"><img src="assets/we-are-6.png.png" alt="Design 6"></button>
+              <button class="arc-card" type="button"><img src="assets/online-workshop.png.png" alt="Online workshop"></button>
+              <button class="arc-card" type="button"><img src="assets/member-month.png.PNG" alt="Member of month"></button>
+            </div>
+          </div>
+          <button class="arc-btn next" type="button" aria-label="Next">&#10095;</button>
+        </div>
+      </div>
+
+      <!-- Project 03 -->
+      <div class="project-block reveal">
+        <div class="project-meta">
+          <span class="project-num">03</span>
+          <div>
+            <h3 class="project-title">Video Editing Projects</h3>
+            <p class="project-desc">Video projects created using CapCut, focused on storytelling, rhythm, and engaging social media content.</p>
+            <div class="project-tags">
+              <span>CapCut</span>
+              <span>Video Editing</span>
+              <span>Instagram Reels</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="video-grid">
+          <a href="https://www.instagram.com/reel/DSk-lnbjNL9/?igsh=aHdjNmJjOWpud2Yw" target="_blank" class="video-card">
+            <div class="video-thumb">
+              <img src="assets/video-cover-1.png.PNG" alt="Video Project 1">
+              <div class="video-overlay">
+                <span class="play-icon">▶</span>
+                <span class="play-label">Watch on Instagram</span>
+              </div>
+            </div>
+            <p>Video Project 1</p>
+          </a>
+
+          <a href="https://www.instagram.com/reel/DMx6ebLsG6H/?igsh=MWgzMmZ6cTF4bXlmaw==" target="_blank" class="video-card">
+            <div class="video-thumb">
+              <img src="assets/video-cover-2.png.PNG" alt="Video Project 2">
+              <div class="video-overlay">
+                <span class="play-icon">▶</span>
+                <span class="play-label">Watch on Instagram</span>
+              </div>
+            </div>
+            <p>Video Project 2</p>
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===================== CONTACT ===================== -->
+  <section id="contact" class="contact reveal">
+    <div class="container">
+
+      <div class="section-tag">Let's Talk</div>
+      <h2 class="section-title centered">Get In Touch</h2>
+      <p class="section-desc">Open to collaboration, freelance projects, and professional opportunities.</p>
+
+      <div class="contact-cards">
+
+        <!-- Email -->
+        <a href="mailto:malakbouguern03@gmail.com" class="contact-card glass-card">
+          <div class="contact-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+              <polyline points="22,6 12,13 2,6"/>
+            </svg>
+          </div>
+          <div class="contact-body">
+            <span class="contact-label">Email</span>
+            <span class="contact-value">Email Me</span>
+            <span class="contact-sub">malakbouguern03@gmail.com</span>
+          </div>
+          <svg class="contact-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M7 17L17 7M17 7H7M17 7v10"/>
+          </svg>
+        </a>
+
+        <!-- LinkedIn -->
+        <a href="https://www.linkedin.com/in/malak-bouguern-95133a2a6" target="_blank" rel="noopener" class="contact-card glass-card">
+          <div class="contact-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+              <rect x="2" y="9" width="4" height="12"/>
+              <circle cx="4" cy="4" r="2"/>
+            </svg>
+          </div>
+          <div class="contact-body">
+            <span class="contact-label">LinkedIn</span>
+            <span class="contact-value">Malak Bouguern</span>
+            <span class="contact-sub">Connect with me</span>
+          </div>
+          <svg class="contact-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M7 17L17 7M17 7H7M17 7v10"/>
+          </svg>
+        </a>
+
+        <!-- GitHub -->
+        <a href="https://github.com/malakbouguern03-lgtm" target="_blank" rel="noopener" class="contact-card glass-card">
+          <div class="contact-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+            </svg>
+          </div>
+          <div class="contact-body">
+            <span class="contact-label">GitHub</span>
+            <span class="contact-value">malakbouguern03-lgtm</span>
+            <span class="contact-sub">View my repositories</span>
+          </div>
+          <svg class="contact-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M7 17L17 7M17 7H7M17 7v10"/>
+          </svg>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <span class="footer-logo">Malak<span class="accent">.</span></span>
+      <p>© 2026 Malak Bouguern. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#projects">Work</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox-close" id="lightboxClose">✕</button>
+    <img id="lightboxImg" src="" alt="">
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
